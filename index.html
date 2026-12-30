@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Caro-Kann practice</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Learn and practise the Caro-Kann Defence as Black. Works offline.">
+<meta name="theme-color" content="#5a1130">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Caro-Kann">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Caro-Kann practice</h1>
+  <div class="modes" role="group" aria-label="Mode">
+    <button id="mode-learn" data-mode="learn">Learn</button>
+    <button id="mode-practise" data-mode="practise">Practise</button>
+    <button id="mode-mix" data-mode="mix">Surprise mix</button>
+  </div>
+</header>
+
+<main>
+  <div id="board" role="group" aria-label="Chess board, you are Black"></div>
+
+  <section class="panel" aria-label="Current line">
+    <div class="line-title">
+      <p id="line-group"></p>
+      <h2 id="line-name"></h2>
+    </div>
+    <div id="message" aria-live="polite">
+      <h3 id="message-title"></h3>
+      <p id="message-text"></p>
+    </div>
+    <div id="buttons"></div>
+    <ol id="moves" aria-label="Moves so far"></ol>
+  </section>
+</main>
+
+<section class="lines" id="lines-section">
+  <h2>Choose a line</h2>
+  <p id="progress"></p>
+  <div id="lines"></div>
+</section>
+
+<footer>
+  <p>To install it on an iPhone, open this page in Safari, tap Share, then Add to Home Screen. On Android, use Chrome's menu. <span id="offline"></span></p>
+  <p>Chess pieces by Cburnett and Rfc1394, adapted by shaack, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Chess rules by <a href="https://github.com/jhlywa/chess.js">chess.js</a>.</p>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
